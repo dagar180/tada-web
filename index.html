@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TaDa · Libretas, stickers y más</title>
-<meta name="description" content="Libretas, planners, stickers y separadores personalizados, hechos a mano. Pide el tuyo por WhatsApp.">
+<meta name="description" content="Libretas, agendas, planners, stickers y separadores personalizados, hechos a mano. Pide el tuyo por WhatsApp.">
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -207,7 +207,7 @@ footer small{display:block;text-align:center;margin-top:2.2rem;color:#8d877e;wid
           <span class="subrayado">con tu estilo
             <svg viewBox="0 0 300 20" preserveAspectRatio="none"><path d="M3 14 Q 75 2 150 11 T 297 8" fill="none" stroke="#f2b035" stroke-width="6" stroke-linecap="round"/></svg>
           </span></h1>
-        <p class="lead">Libretas, planners, stickers y separadores personalizados. Tú nos cuentas la idea y nosotros la convertimos en algo que vas a querer usar todos los días.</p>
+        <p class="lead">Libretas, agendas, planners, stickers y separadores personalizados. Tú nos cuentas la idea y nosotros la convertimos en algo que vas a querer usar todos los días.</p>
         <div class="acciones">
           <a class="boton boton-wa" href="#pedido"><svg><use href="#wa"/></svg>Quiero el mío</a>
           <a class="boton boton-borde" href="#productos">Ver productos</a>
@@ -227,8 +227,8 @@ footer small{display:block;text-align:center;margin-top:2.2rem;color:#8d877e;wid
 
   <div class="cinta" aria-hidden="true">
     <div class="cinta-pista">
-      <span>Libretas <b>✦</b> Planners <b>✦</b> Stickers <b>✦</b> Holográficos <b>✦</b> Separadores <b>✦</b> Regalos <b>✦</b> Recuerdos para eventos <b>✦</b></span>
-      <span>Libretas <b>✦</b> Planners <b>✦</b> Stickers <b>✦</b> Holográficos <b>✦</b> Separadores <b>✦</b> Regalos <b>✦</b> Recuerdos para eventos <b>✦</b></span>
+      <span>Libretas <b>✦</b> Agendas <b>✦</b> Planners <b>✦</b> Stickers <b>✦</b> Holográficos <b>✦</b> Separadores <b>✦</b> Regalos <b>✦</b> Recuerdos para eventos <b>✦</b></span>
+      <span>Libretas <b>✦</b> Agendas <b>✦</b> Planners <b>✦</b> Stickers <b>✦</b> Holográficos <b>✦</b> Separadores <b>✦</b> Regalos <b>✦</b> Recuerdos para eventos <b>✦</b></span>
     </div>
   </div>
 
@@ -348,6 +348,7 @@ const WHATSAPP = '525631931305';
 const ARTE = {
   libreta: `<svg viewBox="0 0 120 120"><rect x="28" y="16" width="70" height="90" rx="8" fill="#3f8f90"/><rect x="34" y="16" width="64" height="90" rx="8" fill="#5fb0ae"/><g fill="#232323">${[24,36,48,60,72,84,96].map(y=>`<rect x="22" y="${y}" width="16" height="5" rx="2.5"/>`).join('')}</g><path d="M66 50c-4-7-15-4-12 4 2 5 12 11 12 11s10-6 12-11c3-8-8-11-12-4z" fill="#ef8f8f"/><rect x="48" y="76" width="36" height="4" rx="2" fill="#fff" opacity=".7"/><rect x="54" y="84" width="24" height="4" rx="2" fill="#fff" opacity=".7"/></svg>`,
   mini: `<svg viewBox="0 0 120 120"><rect x="32" y="22" width="58" height="78" rx="10" fill="#f2b035"/><rect x="38" y="22" width="52" height="78" rx="10" fill="#f7c65f"/><rect x="80" y="22" width="6" height="78" fill="#ef8f8f"/><circle cx="62" cy="54" r="12" fill="#fff" opacity=".85"/><path d="M62 47l2 5 5 .4-4 3.3 1.3 5-4.3-2.8-4.3 2.8 1.3-5-4-3.3 5-.4z" fill="#f2b035"/><rect x="48" y="76" width="28" height="4" rx="2" fill="#fff" opacity=".8"/></svg>`,
+  agenda: `<svg viewBox="0 0 120 120"><rect x="26" y="14" width="72" height="92" rx="10" fill="#2c6b6c"/><rect x="32" y="14" width="66" height="92" rx="10" fill="#3f8f90"/><rect x="26" y="14" width="12" height="92" rx="6" fill="#232323" opacity=".85"/><rect x="46" y="28" width="42" height="40" rx="6" fill="#fff"/><rect x="46" y="28" width="42" height="11" rx="5" fill="#ef8f8f"/><text x="67" y="62" font-family="Fredoka,Arial" font-weight="700" font-size="20" fill="#232323" text-anchor="middle">15</text><rect x="46" y="78" width="42" height="5" rx="2.5" fill="#f2b035"/><rect x="52" y="88" width="30" height="4" rx="2" fill="#fff" opacity=".7"/><path d="M90 14v26l-5-4-5 4V14z" fill="#f2b035"/></svg>`,
   planner: `<svg viewBox="0 0 120 120"><rect x="24" y="18" width="76" height="88" rx="8" fill="#ef8f8f"/><rect x="30" y="18" width="70" height="88" rx="8" fill="#fff"/><g fill="#232323">${[26,38,50,62,74,86,98].map(y=>`<rect x="18" y="${y}" width="16" height="5" rx="2.5"/>`).join('')}</g><rect x="40" y="28" width="50" height="10" rx="4" fill="#3f8f90"/><g fill="#e6f4f1" stroke="#bfe3df">${[0,1,2].map(r=>[0,1,2].map(c=>`<rect x="${40+c*17}" y="${44+r*17}" width="14" height="14" rx="3"/>`).join('')).join('')}</g><path d="M60 64l3 3 6-7" stroke="#3f8f90" stroke-width="3" fill="none" stroke-linecap="round"/></svg>`,
   stickers: `<svg viewBox="0 0 120 120"><rect x="22" y="14" width="76" height="94" rx="8" fill="#fff" stroke="#ece5da" stroke-width="3"/><circle cx="44" cy="38" r="13" fill="#f2b035"/><path d="M78 26c-4-7-15-4-12 4 2 5 12 11 12 11s10-6 12-11c3-8-8-11-12-4z" fill="#ef8f8f" transform="translate(-6 4)"/><path d="M40 66l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z" fill="#3f8f90"/><rect x="64" y="64" width="24" height="24" rx="8" fill="#bfe3df" transform="rotate(12 76 76)"/><path d="M92 108l6-6v6z" fill="#ece5da"/></svg>`,
   holo: `<svg viewBox="0 0 120 120"><defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bfe3df"/><stop offset=".35" stop-color="#fde2df"/><stop offset=".65" stop-color="#e3d7ff"/><stop offset="1" stop-color="#fde9bf"/></linearGradient></defs><rect x="22" y="14" width="76" height="94" rx="8" fill="url(#hg)"/><path d="M60 30l7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z" fill="#fff" opacity=".9"/><circle cx="40" cy="88" r="9" fill="#fff" opacity=".8"/><circle cx="80" cy="90" r="6" fill="#fff" opacity=".8"/><path d="M30 24l3 3M86 24l-3 3" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>`,
@@ -357,6 +358,7 @@ const ARTE = {
 const PRODUCTOS = [
   {nombre:'Libreta argollada personalizada', cat:'Libretas', arte:'libreta', fondo:'fondo-teal', texto:'Tamaño carta, 100 páginas y pastas rígidas con el diseño que elijas: tu nombre, una frase o tu ilustración favorita.'},
   {nombre:'Libreta mini con liga', cat:'Libretas', arte:'mini', fondo:'fondo-sol', texto:'Tamaño A6, 80 páginas, portada impresa y cierre con liga. Cabe en cualquier bolsa.'},
+  {nombre:'Agenda personalizada', cat:'Libretas', arte:'agenda', fondo:'fondo-teal', texto:'Agenda anual con fechas, calendario y espacio para notas. Portada con tu nombre, tu foto o el diseño que quieras.'},
   {nombre:'Planner semanal', cat:'Libretas', arte:'planner', fondo:'fondo-rosa', texto:'52 semanas sin fecha para empezar cuando quieras. Argollado y con portada personalizada.'},
   {nombre:'Hoja de stickers personalizados', cat:'Stickers', arte:'stickers', fondo:'fondo-teal', texto:'Hoja tamaño carta en vinil adhesivo con tus diseños, tu logo o tus personajes favoritos.'},
   {nombre:'Stickers holográficos', cat:'Stickers', arte:'holo', fondo:'fondo-rosa', texto:'Con mica holográfica que brilla con la luz. Perfectos para laptops, termos y regalos.'},
